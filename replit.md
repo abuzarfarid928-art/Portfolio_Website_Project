@@ -4,6 +4,10 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+- **Portfolio** (`artifacts/portfolio`) — Abu Zar Farid's personal AI/ML Engineer portfolio website. React + Vite, Framer Motion, GSAP, tsParticles. Preview at `/`. Sections: Hero, About, Experience, Skills, Projects, Certifications, Contact.
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces
